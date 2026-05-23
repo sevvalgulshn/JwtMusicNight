@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../JwtMusicNight.WebUI/JwtMusicNight.WebUI.csproj" />
+  <Project Path="JwtMusicNight.WebApi.csproj" />
+</Solution>
